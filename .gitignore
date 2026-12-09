@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/Tumakov.Tests/Building14.1.cs
+/Tumakov.Tests/RatinalNumberTest.cs
+/.gitignore
